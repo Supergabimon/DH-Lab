@@ -37,4 +37,4 @@ According to the website where I got my Dataset from (slavevoyages.org) the dise
 - Sierra Leone, port unspecified
 - St. Helena
 
-All the disembarking ports listed above are gonna be filtered out from the dataset. 
+All the disembarking ports listed above are gonna be filtered out from the dataset. My initial file however had no matches anyways besides Freetown. But Freetown was the majority of the cases. I eliminated mor around 57'000 rows. Now I'm left with 10'388. However there is a row which has no info about the disembarkation port. I'll clear that one out too. All the remaining disembarkation ports are in the Caribbean.
