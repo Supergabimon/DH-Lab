@@ -27,3 +27,7 @@ This database contains personal information of 91,491 Africans taken from captur
 <https://www.slavevoyages.org/blog/african-origins/165>
 
 There are many ppl who didn't make it to the Americas (according to the database). A big majority was shiped to Free Town from anothe place in Africa. I will focus only on the ppl that are registered as to have disembarked somewhere in the Americas. 
+
+## 01.12.2026
+
+The dataset I want to work with has over 67'000 rows. I have to filter and select. Like I mentioned before, I will filter out all the ppl that were disembarked in the african context itself. I want to work only with names of ppl who made it to the Americas. So all the rows that have "Freetown" as desimbarking port will be cleaned out. I'll use OpenRefine for this procedure. 
