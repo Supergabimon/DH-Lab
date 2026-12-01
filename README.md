@@ -31,3 +31,10 @@ There are many ppl who didn't make it to the Americas (according to the database
 ## 01.12.2026
 
 The dataset I want to work with has over 67'000 rows. I have to filter and select. Like I mentioned before, I will filter out all the ppl that were disembarked in the african context itself. I want to work only with names of ppl who made it to the Americas. So all the rows that have "Freetown" as desimbarking port will be cleaned out. I'll use OpenRefine for this procedure. 
+
+According to the website where I got my Dataset from (slavevoyages.org) the disembarkation ports which were still in Africa were the following:
+- Freetown
+- Sierra Leone, port unspecified
+- St. Helena
+
+All the disembarking ports listed above are gonna be filtered out from the dataset. 
