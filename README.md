@@ -43,3 +43,8 @@ I tried geomapping with my filtered dataset: no success.
 Neither DARIAH-DE Geobrowser nor Palladio gave me an output...
 
 Solution idea: Substitute the names of the ports with coordinates? or add coordinate collumns
+
+## 05.12.2026
+
+Looking for the coordinates of "Gallhinas" made me discover some interesting historical facts. 
+https://en.wikipedia.org/wiki/Gallinas_River_(Sierra_Leone)#cite_note-4
