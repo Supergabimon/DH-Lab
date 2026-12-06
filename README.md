@@ -48,3 +48,7 @@ Solution idea: Substitute the names of the ports with coordinates? or add coordi
 
 Looking for the coordinates of "Gallhinas" made me discover some interesting historical facts. 
 https://en.wikipedia.org/wiki/Gallinas_River_(Sierra_Leone)#cite_note-4
+
+## 06.12.2026
+
+Looking for coordinates isn't as simple as I thought. Some places have changed name. Some places are aereas of rivers and mangrooves. Some instead are very clear and have memorials on it (for example "Bimbia")
